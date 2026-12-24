@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HiChat - Politique de confidentialité</title>
+  <link rel="alternate" hreflang="fr" href="https://duclems.github.io/hichat-privacy/">
+  <link rel="alternate" hreflang="en" href="https://duclems.github.io/hichat-privacy/en.html">
+  <link rel="alternate" hreflang="es" href="https://duclems.github.io/hichat-privacy/es.html">
+  <link rel="alternate" hreflang="de" href="https://duclems.github.io/hichat-privacy/de.html">
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; font-family: "Segoe UI", sans-serif; line-height: 1.55; color: #1a1a1a; background: #f6f6f7; }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: 1.7rem; margin: 0 0 8px; }
+    h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+    p, li { font-size: 1rem; }
+    .meta { color: #555; margin-bottom: 24px; }
+    a { color: #5b21b6; }
+    .langs { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 20px; }
+    .langs a { border: 1px solid #d4d4d8; background: #fff; border-radius: 999px; padding: 6px 12px; text-decoration: none; color: #1a1a1a; }
+    .langs a[aria-current="page"] { background: #5b21b6; border-color: #5b21b6; color: #fff; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="langs" aria-label="Langue">
+      <a href="./" aria-current="page">Français</a>
+      <a href="en.html">English</a>
+      <a href="es.html">Español</a>
+      <a href="de.html">Deutsch</a>
+    </nav>
+    <h1>Politique de confidentialité de HiChat</h1>
+    <p class="meta">Éditeur : Duclems<br>Dernière mise à jour : 24 décembre 2026</p>
+    <p>HiChat est un overlay Windows qui affiche le chat Twitch d'une chaîne. Cette page explique quelles informations l'application utilise.</p>
+    <h2>Pas de compte HiChat</h2>
+    <p>HiChat n'a pas de serveur. L'éditeur ne reçoit pas vos messages, vos jetons ni votre profil. Les données restent sur votre ordinateur, ou sont demandées directement aux services listés plus bas.</p>
+    <h2>Connexion Twitch</h2>
+    <p>La connexion passe par Twitch, dans le navigateur. HiChat ne demande jamais votre mot de passe Twitch. L'autorisation demandée est uniquement la lecture du chat (<code>chat:read</code>).</p>
+    <p>Après connexion, HiChat conserve sur l'ordinateur :</p>
+    <ul>
+      <li>le jeton d'accès et le jeton de renouvellement, dans le Gestionnaire d'identification Windows ;</li>
+      <li>le login Twitch associé à ces jetons.</li>
+    </ul>
+    <p>L'application lit aussi, auprès de Twitch, le nom affiché et la photo de profil, pour les montrer dans les réglages. Ces éléments restent en mémoire pendant la session.</p>
+    <h2>Chat affiché</h2>
+    <p>HiChat reçoit les messages publics du chat de la chaîne connectée : texte, pseudo, badges, réponses, et événements comme les abonnements, raids ou bits. Ces messages sont affichés puis retirés de l'écran. Ils ne sont pas envoyés à l'éditeur.</p>
+    <h2>Réglages enregistrés sur l'ordinateur</h2>
+    <p>Les réglages sont dans <code>%APPDATA%\HiChat\config.json</code>. Ce fichier peut contenir :</p>
+    <ul>
+      <li>les options d'affichage ;</li>
+      <li>les pseudos masqués et les mots filtrés ;</li>
+      <li>les pronoms et les noms personnalisés définis dans le chat.</li>
+    </ul>
+    <p>Les images de badges et d'emotes peuvent être mises en cache dans <code>%LOCALAPPDATA%\HiChat\images</code>.</p>
+    <h2>Services contactés</h2>
+    <p>Pour afficher le chat, HiChat contacte :</p>
+    <ul>
+      <li>Twitch, pour la connexion, le profil, les badges, les cheermotes et le chat ;</li>
+      <li>BetterTTV, FrankerFaceZ et 7TV, pour les emotes de ces services.</li>
+    </ul>
+    <p>Ces services reçoivent l'adresse IP de l'ordinateur et la demande effectuée, selon leurs propres politiques. HiChat n'utilise ni publicité, ni mesure d'audience, ni revente de données.</p>
+    <h2>Vos choix</h2>
+    <ul>
+      <li><strong>Se déconnecter</strong> révoque le jeton Twitch et l'efface de l'ordinateur.</li>
+      <li><strong>Supprimer les données locales</strong> déconnecte le compte et remet les réglages à zéro.</li>
+      <li>Vous pouvez aussi supprimer les dossiers <code>%APPDATA%\HiChat</code> et <code>%LOCALAPPDATA%\HiChat</code>, puis retirer l'entrée HiChat du Gestionnaire d'identification Windows.</li>
+      <li>Vous pouvez révoquer l'accès de HiChat depuis les paramètres de connexion de votre compte Twitch.</li>
+    </ul>
+    <h2>Contact</h2>
+    <p>Pour une question sur cette politique : <a href="mailto:duclems@gmail.com">duclems@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
